@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yannis Gabriel Nacu — Psychology, Debate, Writing & Design</title>
+  <meta name="description" content="Personal portfolio of Yannis Gabriel Nacu, a Bucharest student interested in psychology, debate, writing, design and youth advocacy." />
+  <meta property="og:title" content="Yannis Gabriel Nacu — Psychology, Debate, Writing & Design" />
+  <meta property="og:description" content="Psychology · debate · writing · design · youth advocacy." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#3D1534" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand"><span class="brand-star" aria-hidden="true"></span> <span id="brandName">YANNIS GABRIEL NACU</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">personal issue / 2026</span>
+          <h1 class="display">
+            <span id="heroFirst">YANNIS</span>
+            <span class="outline" id="heroMiddle">GABRIEL</span>
+            <span id="heroLast">NACU</span>
+          </h1>
+          <p class="hero-intro" id="heroIntro">I’m a student from Bucharest interested in the way people think, argue, create, and connect.</p>
+          <div class="hero-meta" id="heroTags"></div>
+          <div class="hero-actions">
+            <a class="btn primary" href="#work">explore my work ↘</a>
+            <a class="btn" href="#contact">say hello</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portrait">
+          <!-- ✏️ HERO IMAGE is controlled in js/content.js -->
+          <figure class="portrait-frame" id="heroPortrait">
+            <div class="portrait-placeholder">
+              <img class="photo-img hero-photo" id="heroImage" src="assets/hero.webp" alt="Yannis portrait">
+            </div>
+          </figure>
+          <span class="star hero-star-1" aria-hidden="true"></span>
+          <span class="star hero-star-2" aria-hidden="true"></span>
+          <div class="stamp">BUCHAREST,<br>ROMANIA<br>✦</div>
+          <div class="vertical-word" aria-hidden="true">PORTFOLIO PORTFOLIO</div>
+        </div>
+      </div>
+      <div class="scroll-badge">scroll<br>to meet me ↓</div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <span class="kicker">about me</span>
+          <h2 class="display">Hello,<br>I’m <span id="aboutHeadingName">Yannis</span>.</h2>
+
+          <!-- ✏️ EDIT YOUR ABOUT TEXT in js/content.js -->
+          <div id="aboutParagraphs"></div>
+          <div class="facts" id="aboutFacts"></div>
+        </div>
+
+        <div class="about-visual reveal">
+          <div class="about-caption" aria-hidden="true">PROFILE</div>
+          <!-- ✏️ ABOUT IMAGE is controlled in js/content.js -->
+          <div class="about-photo" id="aboutPortrait">
+            <img class="photo-img" id="aboutImage" src="assets/graduation.webp" alt="Yannis portrait">
+          </div>
+          <span class="sticker s1">psychology</span>
+          <span class="sticker s2">ethics</span>
+          <span class="sticker s3">debate</span>
+          <span class="sticker s4">creative work</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="care">
+      <div class="wrap">
+        <div class="care-top reveal">
+          <div><span class="kicker">the things I keep coming back to</span><h2 class="display">What I care about</h2></div>
+          <p class="care-note">A mix of questions, skills and obsessions. They overlap more often than they stay in neat categories.</p>
+        </div>
+        <!-- ✏️ Edit items in js/content.js -->
+        <div class="care-grid" id="careGrid"></div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <span class="kicker reveal">some places I’ve learned by doing</span>
+        <h2 class="display reveal">Experience</h2>
+        <!-- ✏️ Edit entries in js/content.js -->
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="work-head reveal">
+          <div><span class="kicker">selected work / ideas / proof I actually do things</span><h2 class="display">Work</h2></div>
+          <p>A mix of published writing, design, Model UN work and personal pieces. Edit titles, descriptions, and images in the content file.</p>
+        </div>
+        <!-- ✏️ Edit project cards in js/content.js -->
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <section class="awards" id="awards">
+      <div class="wrap">
+        <span class="kicker reveal">small clippings, big memories</span>
+        <h2 class="display reveal">Awards & highlights</h2>
+        <!-- ✏️ Edit awards in js/content.js -->
+        <div class="clippings" id="awardsGrid"></div>
+      </div>
+    </section>
+
+    <section class="skills">
+      <div class="wrap">
+        <span class="kicker reveal">toolbox, minus fake percentages</span>
+        <h2 class="display reveal">Things I can actually do</h2>
+        <!-- ✏️ Edit skills in js/content.js -->
+        <div class="skill-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section class="curious">
+      <div class="wrap">
+        <span class="kicker reveal">currently curious about</span>
+        <h2 class="display reveal">Questions I’m carrying around lately</h2>
+        <!-- ✏️ Edit notes in js/content.js -->
+        <div class="notes" id="notesGrid"></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <span class="kicker reveal" id="contactKicker">end note / start conversation</span>
+        <h2 class="display reveal" id="contactHeading">have an idea, opportunity, article, debate, or weird question?</h2>
+        <p class="sub reveal" id="contactSub">I’d probably love to hear it.</p>
+        <!-- ✏️ Edit buttons in js/content.js -->
+        <div class="contact-actions reveal" id="contactButtons"></div>
+        <footer>
+          <div><strong id="footerName">YANNIS GABRIEL NACU</strong><br><span id="footerLocation">Based in Bucharest, Romania.</span></div>
+          <div>made with curiosity · <span id="year"></span></div>
+          <a href="#top">back to top ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
