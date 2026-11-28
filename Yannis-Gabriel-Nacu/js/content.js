@@ -22,11 +22,11 @@ window.PORTFOLIO_CONTENT = {
       "I’m a student from Bucharest interested in the way people think, argue, create, and connect.",
     heroTags: ["psychology", "debate", "writing", "design", "youth advocacy"],
     aboutParagraphs: [
-      "I’m a 9th-grade student at Colegiul Național “Iulia Hașdeu” in Bucharest. Most of what I do sits somewhere between psychology, ethics, communication and creative work — whether I’m debating an idea, writing an article, designing a campaign, or listening to someone who needs to be heard.",
+      "I’m a 9th-grade student at Colegiul Național “Iulia Hasdeu” in Bucharest. Most of what I do sits somewhere between psychology, ethics, communication and creative work — whether I’m debating an idea, writing an article, designing a campaign, or listening to someone who needs to be heard.",
       "I’m especially curious about what makes people choose, believe, disagree, persuade and connect."
     ],
     facts: ["Bucharest, RO", "Romanian + English", "student", "open to collaborations"],
-    contactEmail: "hello@yannis.example", // ✏️ Replace this with your real email if you want it public
+    contactEmail: "nacuyannisgabriel@gmail.com", // ✏️ Replace this with your real email if you want it public
     linkedinUrl: "https://www.linkedin.com/in/yannis-gabriel-nacu-1b4120290",
     heroImage: "assets/hero.webp",
     aboutImage: "assets/graduation.webp",
@@ -62,17 +62,17 @@ window.PORTFOLIO_CONTENT = {
   experiences: [
     {
       year: "2026",
-      meta: "Jun 2026 — present",
+      meta: "Jun 2026 — Nov 2026",
       role: "Global Student Ambassador",
       organisation: "Crimson Education",
       text: "Outreach, global student community-building and sharing educational opportunities designed to help young people access ambitious academic and leadership experiences."
     },
     {
-      year: "2025",
-      meta: "Oct 2025 — present",
-      role: "Editorial Writer",
+      year: "2026",
+      meta: "Nov 2026 — present",
+      role: "Department Director for Vulnerable and Ethical Groups and Special Learning",
       organisation: "Bucharest Municipal Students’ Council (CMEB)",
-      text: "Writing articles and student-facing materials around education, civic involvement and the realities young people experience inside the school system."
+      text: "Proposing projects and cotributing in education, civic involvement and grasping the realities young people experience inside the school system."
     },
     {
       year: "2023",
@@ -127,7 +127,7 @@ window.PORTFOLIO_CONTENT = {
   ],
 
   awards: [
-    { date: "Jul 2026", title: "Best Delegate — WHO", text: "AG-MUN 2026 · Delegate of Japan.", seal: "★" },
+    { date: "Octomber 2026", title: "Best Delegate — TSRPR", text: "Cervantes MUN 2026 · Best Judge ", seal: "★" },
     { date: "2026", title: "Outstanding Delegate — WHO", text: "ivMUN 2026 · Republic of India.", seal: "✦" },
     { date: "2025–2026", title: "Debate Olympiad", text: "Individual mention (2025), team second prize (2025), and team third prize (2026).", seal: "↗" }
   ],
@@ -164,7 +164,7 @@ window.PORTFOLIO_CONTENT = {
     subheading: "I’d probably love to hear it.",
     buttons: [
       { label: "LinkedIn ↗", href: "https://www.linkedin.com/in/yannis-gabriel-nacu-1b4120290", newTab: true },
-      { label: "Email me", href: "mailto:hello@yannis.example", newTab: false } // ✏️ Change this together with profile.contactEmail
+      { label: "Email me", href: "nacuyannisgabriel@gmail.com", newTab: true } // ✏️ Change this together with profile.contactEmail
     ]
   }
 };
